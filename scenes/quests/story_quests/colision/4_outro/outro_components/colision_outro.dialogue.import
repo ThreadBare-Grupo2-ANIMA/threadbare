@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://box5gj3grhrqm"
+path="res://.godot/imported/colision_outro.dialogue-9c52bfe76ce04e83c89e8cca7867565a.tres"
+
+[deps]
+
+source_file="res://scenes/quests/story_quests/colision/4_outro/outro_components/colision_outro.dialogue"
+dest_files=["res://.godot/imported/colision_outro.dialogue-9c52bfe76ce04e83c89e8cca7867565a.tres"]
+
+[params]
+
+defaults=true

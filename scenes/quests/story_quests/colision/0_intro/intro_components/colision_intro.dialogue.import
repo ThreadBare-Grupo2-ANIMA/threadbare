@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://di8icb7sixls4"
+path="res://.godot/imported/colision_intro.dialogue-013bc8ba68214abbfbd992c8b0869425.tres"
+
+[deps]
+
+source_file="res://scenes/quests/story_quests/colision/0_intro/intro_components/colision_intro.dialogue"
+dest_files=["res://.godot/imported/colision_intro.dialogue-013bc8ba68214abbfbd992c8b0869425.tres"]
+
+[params]
+
+defaults=true

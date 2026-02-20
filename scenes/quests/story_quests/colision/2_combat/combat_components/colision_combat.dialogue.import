@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://cwkasl84odqfw"
+path="res://.godot/imported/colision_combat.dialogue-0617753ebdf0a392225676c0b3d696b1.tres"
+
+[deps]
+
+source_file="res://scenes/quests/story_quests/colision/2_combat/combat_components/colision_combat.dialogue"
+dest_files=["res://.godot/imported/colision_combat.dialogue-0617753ebdf0a392225676c0b3d696b1.tres"]
+
+[params]
+
+defaults=true

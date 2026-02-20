@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://ckidtguvwd0e4"
+path="res://.godot/imported/colision_checkpoint.dialogue-e16bf003d500bfe3149450f2d137f699.tres"
+
+[deps]
+
+source_file="res://scenes/quests/story_quests/colision/1_stealth/stealth_components/colision_checkpoint.dialogue"
+dest_files=["res://.godot/imported/colision_checkpoint.dialogue-e16bf003d500bfe3149450f2d137f699.tres"]
+
+[params]
+
+defaults=true
