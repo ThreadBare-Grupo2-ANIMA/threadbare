@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://bneqvcfx7fsqk"
+path="res://.godot/imported/colision_sequence_puzzle.dialogue-c3f233bcf50c88b4676889a4980852b0.tres"
+
+[deps]
+
+source_file="res://scenes/quests/story_quests/colision/3_sequence_puzzle/colision_sequence_puzzle.dialogue"
+dest_files=["res://.godot/imported/colision_sequence_puzzle.dialogue-c3f233bcf50c88b4676889a4980852b0.tres"]
+
+[params]
+
+defaults=true

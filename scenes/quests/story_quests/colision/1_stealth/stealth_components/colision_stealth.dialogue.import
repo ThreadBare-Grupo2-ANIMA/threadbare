@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://dbbqkan1ox4qc"
+path="res://.godot/imported/colision_stealth.dialogue-cc666de6d651652b6c8a2ab007732cb0.tres"
+
+[deps]
+
+source_file="res://scenes/quests/story_quests/colision/1_stealth/stealth_components/colision_stealth.dialogue"
+dest_files=["res://.godot/imported/colision_stealth.dialogue-cc666de6d651652b6c8a2ab007732cb0.tres"]
+
+[params]
+
+defaults=true
